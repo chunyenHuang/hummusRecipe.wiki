@@ -7,7 +7,7 @@ https://github.com/chunyenHuang/hummusRecipe/issues/51
 ### Docker
 https://github.com/chunyenHuang/hummusRecipe/issues/83
 
-#### Alpine
+### Docker Alpine
 https://github.com/chunyenHuang/hummusRecipe/issues/170
 
 ### How to add Chinese character to pdf？
